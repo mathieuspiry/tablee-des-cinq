@@ -152,5 +152,19 @@
    "tarte-tomates-moutarde",
    "wraps-poisson-pane-avocat"
   ]
+ },
+ {
+  "id": "2026-W49",
+  "start": "2026-11-30",
+  "recipes": [
+   "soupe-patate-douce-coco",
+   "saumon-croute-quinoa-haricots",
+   "pizza-margherita",
+   "poisson-pane-puree-patate-douce",
+   "gratin-pates-jambon-brocoli",
+   "burgers-frites-patate-douce",
+   "bolognaise-maison",
+   "tomate-mozza-avocat-pates-pesto"
+  ]
  }
 ]
