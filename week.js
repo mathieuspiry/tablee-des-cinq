@@ -1,34 +1,34 @@
 // Menu de la semaine. Fichier régénéré automatiquement chaque vendredi matin par generate_week.py.
 window.WEEK = {
-  "id": "2026-W49",
-  "label": "Semaine du 30 novembre au 6 décembre 2026",
-  "start": "2026-11-30",
-  "generatedAt": "2026-11-27",
-  "intro": "Novembre : veloutés, gratins et purées maison. Au menu, deux favoris de la maison : velouté de patate douce et carotte au lait de coco et poisson pané.",
+  "id": "2026-W50",
+  "label": "Semaine du 7 au 13 décembre 2026",
+  "start": "2026-12-07",
+  "generatedAt": "2026-12-04",
+  "intro": "Décembre : plats simples et chauds, un dimanche généreux. Au menu, deux favoris de la maison : omelette aux courgettes et émincé de poulet au miel.",
   "slots": [
     {
       "key": "lun-diner",
       "day": "Lundi",
       "meal": "Dîner",
-      "recipe": "soupe-patate-douce-coco"
+      "recipe": "omelette-courgettes-pdt"
     },
     {
       "key": "mar-diner",
       "day": "Mardi",
       "meal": "Dîner",
-      "recipe": "saumon-croute-quinoa-haricots"
+      "recipe": "pates-thon-tomates"
     },
     {
       "key": "mer-diner",
       "day": "Mercredi",
       "meal": "Dîner",
-      "recipe": "pizza-margherita"
+      "recipe": "poulet-miel-carottes-riz"
     },
     {
       "key": "jeu-diner",
       "day": "Jeudi",
       "meal": "Dîner",
-      "recipe": "poisson-pane-puree-patate-douce"
+      "recipe": "dahl-lentilles-corail"
     },
     {
       "key": "ven-diner",
@@ -40,7 +40,7 @@ window.WEEK = {
       "key": "sam-dej",
       "day": "Samedi",
       "meal": "Déjeuner",
-      "recipe": "gratin-pates-jambon-brocoli"
+      "recipe": "saumon-croute-quinoa-haricots"
     },
     {
       "key": "sam-diner",
@@ -52,13 +52,13 @@ window.WEEK = {
       "key": "dim-dej",
       "day": "Dimanche",
       "meal": "Déjeuner",
-      "recipe": "bolognaise-maison"
+      "recipe": "chili-doux-riz"
     },
     {
       "key": "dim-diner",
       "day": "Dimanche",
       "meal": "Dîner",
-      "recipe": "tomate-mozza-avocat-pates-pesto"
+      "recipe": "soupe-patate-douce-coco"
     }
   ]
 };

@@ -166,5 +166,19 @@
    "bolognaise-maison",
    "tomate-mozza-avocat-pates-pesto"
   ]
+ },
+ {
+  "id": "2026-W50",
+  "start": "2026-12-07",
+  "recipes": [
+   "omelette-courgettes-pdt",
+   "pates-thon-tomates",
+   "poulet-miel-carottes-riz",
+   "dahl-lentilles-corail",
+   "saumon-croute-quinoa-haricots",
+   "burgers-frites-patate-douce",
+   "chili-doux-riz",
+   "soupe-patate-douce-coco"
+  ]
  }
 ]
