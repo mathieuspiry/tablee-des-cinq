@@ -1,34 +1,34 @@
 // Menu de la semaine. Fichier régénéré automatiquement chaque vendredi matin par generate_week.py.
 window.WEEK = {
-  "id": "2026-W50",
-  "label": "Semaine du 7 au 13 décembre 2026",
-  "start": "2026-12-07",
-  "generatedAt": "2026-12-04",
-  "intro": "Décembre : plats simples et chauds, un dimanche généreux. Au menu, deux favoris de la maison : omelette aux courgettes et émincé de poulet au miel.",
+  "id": "2026-W51",
+  "label": "Semaine du 14 au 20 décembre 2026",
+  "start": "2026-12-14",
+  "generatedAt": "2026-12-11",
+  "intro": "Décembre : plats simples et chauds, un dimanche généreux. Au menu, deux favoris de la maison : cabillaud en papillote et saumon au four. Dimanche midi, hachis parmentier express : le four fait le travail.",
   "slots": [
     {
       "key": "lun-diner",
       "day": "Lundi",
       "meal": "Dîner",
-      "recipe": "omelette-courgettes-pdt"
+      "recipe": "tofu-croustillant-riz-legumes"
     },
     {
       "key": "mar-diner",
       "day": "Mardi",
       "meal": "Dîner",
-      "recipe": "pates-thon-tomates"
+      "recipe": "cabillaud-papillote-pdt-carottes-miel"
     },
     {
       "key": "mer-diner",
       "day": "Mercredi",
       "meal": "Dîner",
-      "recipe": "poulet-miel-carottes-riz"
+      "recipe": "riz-saute-oeufs-petits-pois"
     },
     {
       "key": "jeu-diner",
       "day": "Jeudi",
       "meal": "Dîner",
-      "recipe": "dahl-lentilles-corail"
+      "recipe": "poulet-curry-coco-riz"
     },
     {
       "key": "ven-diner",
@@ -40,25 +40,25 @@ window.WEEK = {
       "key": "sam-dej",
       "day": "Samedi",
       "meal": "Déjeuner",
-      "recipe": "saumon-croute-quinoa-haricots"
+      "recipe": "pates-brocoli-parmesan"
     },
     {
       "key": "sam-diner",
       "day": "Samedi",
       "meal": "Dîner",
-      "recipe": "burgers-frites-patate-douce"
+      "recipe": "pizza-jambon-champignons"
     },
     {
       "key": "dim-dej",
       "day": "Dimanche",
       "meal": "Déjeuner",
-      "recipe": "chili-doux-riz"
+      "recipe": "hachis-parmentier"
     },
     {
       "key": "dim-diner",
       "day": "Dimanche",
       "meal": "Dîner",
-      "recipe": "soupe-patate-douce-coco"
+      "recipe": "saumon-four-riz-courgettes"
     }
   ]
 };
