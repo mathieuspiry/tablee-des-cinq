@@ -1,34 +1,34 @@
 // Menu de la semaine. Fichier régénéré automatiquement chaque vendredi matin par generate_week.py.
 window.WEEK = {
-  "id": "2026-W51",
-  "label": "Semaine du 14 au 20 décembre 2026",
-  "start": "2026-12-14",
-  "generatedAt": "2026-12-11",
-  "intro": "Décembre : plats simples et chauds, un dimanche généreux. Au menu, deux favoris de la maison : cabillaud en papillote et saumon au four. Dimanche midi, hachis parmentier express : le four fait le travail.",
+  "id": "2026-W52",
+  "label": "Semaine du 21 au 27 décembre 2026",
+  "start": "2026-12-21",
+  "generatedAt": "2026-12-18",
+  "intro": "Décembre : plats simples et chauds, un dimanche généreux. Au menu, deux favoris de la maison : poisson pané et gaufres aux épinards. Dimanche midi, tarte tomates : le four fait le travail.",
   "slots": [
     {
       "key": "lun-diner",
       "day": "Lundi",
       "meal": "Dîner",
-      "recipe": "tofu-croustillant-riz-legumes"
+      "recipe": "wok-boeuf-legumes-nouilles"
     },
     {
       "key": "mar-diner",
       "day": "Mardi",
       "meal": "Dîner",
-      "recipe": "cabillaud-papillote-pdt-carottes-miel"
+      "recipe": "poisson-pane-frites-petits-pois"
     },
     {
       "key": "mer-diner",
       "day": "Mercredi",
       "meal": "Dîner",
-      "recipe": "riz-saute-oeufs-petits-pois"
+      "recipe": "rosti-oeufs-salade"
     },
     {
       "key": "jeu-diner",
       "day": "Jeudi",
       "meal": "Dîner",
-      "recipe": "poulet-curry-coco-riz"
+      "recipe": "crevettes-ail-nouilles-legumes"
     },
     {
       "key": "ven-diner",
@@ -40,25 +40,25 @@ window.WEEK = {
       "key": "sam-dej",
       "day": "Samedi",
       "meal": "Déjeuner",
-      "recipe": "pates-brocoli-parmesan"
+      "recipe": "gaufres-epinards"
     },
     {
       "key": "sam-diner",
       "day": "Samedi",
       "meal": "Dîner",
-      "recipe": "pizza-jambon-champignons"
+      "recipe": "steak-hache-frites-haricots"
     },
     {
       "key": "dim-dej",
       "day": "Dimanche",
       "meal": "Déjeuner",
-      "recipe": "hachis-parmentier"
+      "recipe": "tarte-tomates-moutarde"
     },
     {
       "key": "dim-diner",
       "day": "Dimanche",
       "meal": "Dîner",
-      "recipe": "saumon-four-riz-courgettes"
+      "recipe": "saucisses-puree-petits-pois"
     }
   ]
 };
