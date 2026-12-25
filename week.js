@@ -1,16 +1,16 @@
 // Menu de la semaine. Fichier régénéré automatiquement chaque vendredi matin par generate_week.py.
 window.WEEK = {
-  "id": "2026-W52",
-  "label": "Semaine du 21 au 27 décembre 2026",
-  "start": "2026-12-21",
-  "generatedAt": "2026-12-18",
-  "intro": "Décembre : plats simples et chauds, un dimanche généreux. Au menu, deux favoris de la maison : poisson pané et gaufres aux épinards. Dimanche midi, tarte tomates : le four fait le travail.",
+  "id": "2026-W53",
+  "label": "Semaine du 28 décembre au 3 janvier 2027",
+  "start": "2026-12-28",
+  "generatedAt": "2026-12-25",
+  "intro": "Décembre : plats simples et chauds, un dimanche généreux. Au menu, deux favoris de la maison : poisson pané et velouté de patate douce et carotte au lait de coco. Dimanche midi, hachis parmentier express : le four fait le travail.",
   "slots": [
     {
       "key": "lun-diner",
       "day": "Lundi",
       "meal": "Dîner",
-      "recipe": "wok-boeuf-legumes-nouilles"
+      "recipe": "bol-quinoa-pois-chiches"
     },
     {
       "key": "mar-diner",
@@ -22,13 +22,13 @@ window.WEEK = {
       "key": "mer-diner",
       "day": "Mercredi",
       "meal": "Dîner",
-      "recipe": "rosti-oeufs-salade"
+      "recipe": "pizza-margherita"
     },
     {
       "key": "jeu-diner",
       "day": "Jeudi",
       "meal": "Dîner",
-      "recipe": "crevettes-ail-nouilles-legumes"
+      "recipe": "wraps-poisson-pane-avocat"
     },
     {
       "key": "ven-diner",
@@ -40,25 +40,25 @@ window.WEEK = {
       "key": "sam-dej",
       "day": "Samedi",
       "meal": "Déjeuner",
-      "recipe": "gaufres-epinards"
+      "recipe": "chili-doux-riz"
     },
     {
       "key": "sam-diner",
       "day": "Samedi",
       "meal": "Dîner",
-      "recipe": "steak-hache-frites-haricots"
+      "recipe": "pizza-jambon-champignons"
     },
     {
       "key": "dim-dej",
       "day": "Dimanche",
       "meal": "Déjeuner",
-      "recipe": "tarte-tomates-moutarde"
+      "recipe": "hachis-parmentier"
     },
     {
       "key": "dim-diner",
       "day": "Dimanche",
       "meal": "Dîner",
-      "recipe": "saucisses-puree-petits-pois"
+      "recipe": "soupe-patate-douce-coco"
     }
   ]
 };
