@@ -222,5 +222,19 @@
    "hachis-parmentier",
    "soupe-patate-douce-coco"
   ]
+ },
+ {
+  "id": "2027-W01",
+  "start": "2027-01-04",
+  "recipes": [
+   "tomate-mozza-avocat-pates-pesto",
+   "gratin-pates-jambon-brocoli",
+   "salade-riz-thon",
+   "dahl-lentilles-corail",
+   "poulet-miel-carottes-riz",
+   "burgers-frites-patate-douce",
+   "ratatouille-riz-oeufs",
+   "poisson-pane-puree-patate-douce"
+  ]
  }
 ]
